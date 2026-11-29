@@ -1,6 +1,13 @@
 {
   "films": [
     {
+      "title": "My Neighbor Totoro",
+      "year": "1988",
+      "watchedDate": "2026-11-29",
+      "url": "https://letterboxd.com/hejrafa/film/my-neighbor-totoro/1/",
+      "poster": "https://a.ltrbxd.com/resized/film-poster/4/7/7/5/6/47756-my-neighbor-totoro-0-600-0-900-crop.jpg?v=749abe71ad"
+    },
+    {
       "title": "The Hunger Games: Sunrise on the Reaping",
       "year": "2026",
       "watchedDate": "2026-11-27",
@@ -20,13 +27,6 @@
       "watchedDate": "2026-11-21",
       "url": "https://letterboxd.com/hejrafa/film/the-wild-robot/1/",
       "poster": "https://a.ltrbxd.com/resized/film-poster/1/0/7/1/1/9/6/1071196-the-wild-robot-0-600-0-900-crop.jpg?v=a70bdbaea0"
-    },
-    {
-      "title": "Kingsman: The Secret Service",
-      "year": "2014",
-      "watchedDate": "2026-11-20",
-      "url": "https://letterboxd.com/hejrafa/film/kingsman-the-secret-service/8/",
-      "poster": "https://a.ltrbxd.com/resized/film-poster/1/4/8/2/0/0/148200-kingsman-the-secret-service-0-600-0-900-crop.jpg?v=cd49b739cf"
     }
   ]
 }
