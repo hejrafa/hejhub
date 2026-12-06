@@ -1,6 +1,13 @@
 {
   "films": [
     {
+      "title": "Dune: Part Two",
+      "year": "2024",
+      "watchedDate": "2026-12-06",
+      "url": "https://letterboxd.com/hejrafa/film/dune-part-two/1/",
+      "poster": "https://a.ltrbxd.com/resized/film-poster/6/1/7/4/4/3/617443-dune-part-two-0-600-0-900-crop.jpg?v=cc533700f8"
+    },
+    {
       "title": "Dune",
       "year": "2021",
       "watchedDate": "2026-12-05",
@@ -20,13 +27,6 @@
       "watchedDate": "2026-11-30",
       "url": "https://letterboxd.com/hejrafa/film/la-bola-negra/",
       "poster": "https://a.ltrbxd.com/resized/film-poster/1/3/0/2/0/3/0/1302030-la-bola-negra-0-600-0-900-crop.jpg?v=d8dd544a16"
-    },
-    {
-      "title": "My Neighbor Totoro",
-      "year": "1988",
-      "watchedDate": "2026-11-29",
-      "url": "https://letterboxd.com/hejrafa/film/my-neighbor-totoro/1/",
-      "poster": "https://a.ltrbxd.com/resized/film-poster/4/7/7/5/6/47756-my-neighbor-totoro-0-600-0-900-crop.jpg?v=749abe71ad"
     }
   ]
 }
